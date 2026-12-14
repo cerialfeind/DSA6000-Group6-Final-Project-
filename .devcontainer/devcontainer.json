@@ -1,0 +1,12 @@
+{
+  "name": "RQ2 notebook",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "memory": "8gb" },
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    },
+    "codespaces": { "openFiles": ["DSA6000Q2_population_loss.ipynb"] }
+  }
+}
