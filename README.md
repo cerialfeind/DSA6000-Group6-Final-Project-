@@ -1,6 +1,6 @@
 # RQ2: Population loss in Detroit
 
-The notebook `DSA6000Q2_population_loss.ipynb` has the analysis for research question 2. The repo includes all the data it needs.
+The notebook 'RQ1_Final_Colab (1).ipynb' has the analysis for question 1. 'DSA6000Q2_population_loss.ipynb' has the analysis for research question 2.  ' DBLA_RQ3.ipynb' contains research for  question 3. The repo includes all the data for each question.
 
 ## Run it in the browser (GitHub Codespaces)
 
@@ -14,7 +14,7 @@ The notebook `DSA6000Q2_population_loss.ipynb` has the analysis for research que
 git clone <this repo's URL>
 cd RQ2
 pip install -r requirements.txt
-jupyter notebook DSA6000Q2_population_loss.ipynb
+jupyter notebook (Notebook_Name_Here).ipynb
 ```
 
 Run the notebook from the repo's top folder. It reads data from `data/` using paths relative to that folder.
