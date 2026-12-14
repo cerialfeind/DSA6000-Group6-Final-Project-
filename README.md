@@ -1,4 +1,4 @@
-# RQ2: Population loss in Detroit
+# DSA Final Project Group 6: Analyzing Detroit Land Bank Authority Property Sales
 
 The notebook 'RQ1_Final_Colab (1).ipynb' has the analysis for question 1. 'DSA6000Q2_population_loss.ipynb' has the analysis for research question 2.  ' DBLA_RQ3.ipynb' contains research for  question 3. The repo includes all the data for each question.
 
