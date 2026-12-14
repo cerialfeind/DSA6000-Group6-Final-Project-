@@ -1,0 +1,33 @@
+,perm_importance_macro_f1
+event_year,0.0769
+log_assessed,0.0219
+population,0.0151
+log_floor_area,0.0118
+zoning_district_g_R2,0.005
+log_acreage,0.0049
+blight_demo_events_quarter_mi,0.0039
+lon,0.0019
+nearby_sales_cnt_half_mi,0.0018
+nearby_sales_log_median,0.0016
+bldg_age,0.0013
+zoning_district_g_R3,0.0003
+building_style_g_Income Bungalow,0.0
+is_vacant,0.0
+building_style_g_Vacant Lot,0.0
+zoning_district_g_Other,0.0
+parcel_use_desc_g_INCOME BUNGALOW,0.0
+building_style_g_Other,0.0
+building_style_g_Large Flats,0.0
+parcel_use_desc_g_Other,-0.0003
+parcel_use_desc_g_TWO FAMILY,-0.0008
+parcel_use_desc_g_VACANT RESIDENTIAL,-0.0008
+zoning_district_g_R1,-0.0013
+building_style_g_Single Family,-0.0023
+median_income,-0.0025
+owner_occ,-0.0025
+poverty_rate,-0.0048
+building_style_g_Two Family Flat,-0.006
+dist_downtown_mi,-0.0078
+parcel_use_desc_g_SINGLE FAMILY,-0.0088
+census_tract,-0.0107
+lat,-0.0207

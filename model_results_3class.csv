@@ -1,0 +1,26 @@
+features,model,accuracy,accuracy_sd,macro_f1,macro_precision,macro_recall
+A: location + year + tract,Multinomial LogReg,0.431,0.037,0.417,0.437,0.436
+A: location + year + tract,Decision Tree,0.458,0.039,0.451,0.46,0.458
+A: location + year + tract,Random Forest,0.485,0.028,0.481,0.484,0.486
+A: location + year + tract,KNN,0.465,0.03,0.451,0.455,0.467
+A: location + year + tract,Gradient Boosting,0.483,0.03,0.477,0.479,0.483
+B: + Census income/pop/poverty,Multinomial LogReg,0.419,0.037,0.402,0.408,0.422
+B: + Census income/pop/poverty,Decision Tree,0.463,0.031,0.454,0.463,0.462
+B: + Census income/pop/poverty,Random Forest,0.483,0.027,0.479,0.483,0.484
+B: + Census income/pop/poverty,KNN,0.447,0.024,0.438,0.44,0.448
+B: + Census income/pop/poverty,Gradient Boosting,0.488,0.031,0.483,0.485,0.489
+C: + distance & nearby-sales,Multinomial LogReg,0.448,0.039,0.429,0.433,0.45
+C: + distance & nearby-sales,Decision Tree,0.454,0.038,0.448,0.452,0.454
+C: + distance & nearby-sales,Random Forest,0.482,0.033,0.477,0.479,0.483
+C: + distance & nearby-sales,KNN,0.463,0.035,0.449,0.453,0.465
+C: + distance & nearby-sales,Gradient Boosting,0.486,0.043,0.483,0.485,0.486
+D: + property features,Multinomial LogReg,0.464,0.036,0.454,0.454,0.469
+D: + property features,Decision Tree,0.462,0.024,0.457,0.465,0.464
+D: + property features,Random Forest,0.5,0.031,0.495,0.497,0.503
+D: + property features,KNN,0.442,0.047,0.428,0.432,0.444
+D: + property features,Gradient Boosting,0.509,0.029,0.506,0.508,0.51
+E: all features,Multinomial LogReg,0.458,0.037,0.449,0.451,0.462
+E: all features,Decision Tree,0.469,0.04,0.464,0.468,0.471
+E: all features,Random Forest,0.503,0.03,0.497,0.497,0.505
+E: all features,KNN,0.46,0.033,0.446,0.452,0.461
+E: all features,Gradient Boosting,0.504,0.034,0.502,0.505,0.505
