@@ -21,12 +21,25 @@ Run the notebook from the repo's top folder. It reads data from `data/` using pa
 
 ## Data
 
-| File | Notes |
+The table below lists the repository's analysis inputs and saved RQ3 result tables. Compressed inputs can be read directly by pandas; the RQ1 and RQ3 notebooks currently look for `detroit_cleaned_dataset.csv`, so unzip its `.gz` copy before uploading it to those notebooks.
+
+| File | Contribution to the notebooks |
 |---|---|
-| `data/parcel_file.csv.gz`, `data/blight_tickets.csv.gz` | Compressed to stay under GitHub's 100 MB file limit. pandas reads them directly. |
-| `data/building_permits.csv`, `data/dlba_ownitnow.csv` | |
-| `data/external/acs_2020_tracts.csv` | ACS 2016–20 tract baseline |
-| `data/external/dlba_past_listings.csv` | |
-| `data/external/dlba_auction_sales.csv`, `data/external/city_completed_demolitions.csv` | Saved copies of the City of Detroit ArcGIS layers. The notebook downloads them again only if these files are missing. |
-| `data/external/census_raw/` | 2010 and 2020 census redistricting files and the 2010→2020 tract relationship file |
-| `data/external/tl_2020_26_tract/` | TIGER/Line 2020 census tracts for Michigan |
+| `detroit_cleaned_dataset.csv.gz` | Event-level parcel, auction, permit, blight, demolition, and location history used by RQ1 to predict permits after auction and by RQ3 to model auction prices. |
+| `acs_tracts.json` | Census tract population, income, and poverty characteristics joined to auction sales in RQ3. |
+| `data/parcel_file.csv.gz` | Parcel locations, residential status, and census-tract assignments; supplies tract parcel denominators and geography joins for RQ2. |
+| `data/blight_tickets.csv.gz` | Blight enforcement events used as an RQ2 outcome. |
+| `data/building_permits.csv` | Permit records used to measure investment outcomes in RQ2. |
+| `data/dlba_ownitnow.csv` | DLBA Own It Now sales used with auction and listing records to identify DLBA properties in RQ2. |
+| `data/external/acs_2020_tracts.csv` | ACS 2016–20 tract baseline characteristics used alongside population change in RQ2. |
+| `data/external/dlba_past_listings.csv` | Historical DLBA listings used to identify properties the DLBA sold or listed in RQ2. |
+| `data/external/dlba_auction_sales.csv` | DLBA auction sales used as the exposure in RQ2; a saved City of Detroit ArcGIS copy that the notebook downloads only if missing. |
+| `data/external/city_completed_demolitions.csv` | Completed demolition events used as an RQ2 control and event series; a saved City of Detroit ArcGIS copy that the notebook downloads only if missing. |
+| `data/external/census_raw/mi2010.pl.zip`, `data/external/census_raw/mi2020.pl.zip` | 2010 and 2020 Census redistricting population counts used to calculate tract population change for RQ2. |
+| `data/external/census_raw/TAB2010_TAB2020_ST26.zip` | Census relationship file used to crosswalk 2010 tract boundaries to 2020 tracts for the RQ2 population-change measure. |
+| `data/external/tl_2020_26_tract/tl_2020_26_tract.shp`, `tl_2020_26_tract.dbf`, `tl_2020_26_tract.shx`, `tl_2020_26_tract.prj`, `tl_2020_26_tract.cpg`, `tl_2020_26_tract.shp.ea.iso.xml`, `tl_2020_26_tract.shp.iso.xml` | TIGER/Line 2020 Michigan tract boundaries and their required geometry, attribute, projection, and metadata sidecars; used to assign events and map tracts in RQ2. |
+| `model_results_3class.csv` | Saved RQ3 cross-validation results for predicting low, medium, or high auction-price classes. |
+| `model_results_two_class.csv` | Saved RQ3 cross-validation results for distinguishing low- from high-price auctions. |
+| `model_results_time_split.csv` | Saved RQ3 results from training on earlier years and testing on later auction years. |
+| `feature_importance_3class.csv` | Saved RQ3 permutation feature importance for the three-class price model. |
+| `feature_importance_2class.csv` | Saved RQ3 permutation feature importance for the two-class price model. |
